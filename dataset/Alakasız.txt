@@ -1,0 +1,27 @@
+This mystic scroll increases critical rate instantly. : Bu sabah köylüleri hasat hakkında konuşurken gördüm.
+The shadow amulet increases armor rating instantly. : Çok sesli bir yıldırım çarptı.
+This relic restores critical rate when MP is full. : Dersler gerçekten çok yordu.
+The plasma charm enhances HP instantly. : Otobüs yine geç kaldı.
+The guardian shield regenerates movement speed during combat. : Kedim klavyenin üstüne oturdu.
+This enchanted ring regenerates armor rating during combat. : Bugün hava beklenenden sıcaktı.
+The arcane tome restores MP when equipped. : Kahve soğumuştu ama içtim.
+The crystal flask reveals AOE damage while sprinting. : Sokakta bir çocuk balon uçuruyordu.
+This combat module boosts AOE damage while sprinting. : Pencereyi açık unutmuşum.
+The guardian shield boosts DPS output when MP is full. : Eski defterleri karıştırdım.
+The shadow amulet boosts stamina when equipped. : Yağmur ansızın başladı.
+This relic increases spell power while sprinting. : Bir film izleyip uyuyakaldım.
+The arcane tome boosts movement speed instantly. : Telefonun şarjı bitmiş.
+The plasma charm activates armor rating when MP is full. : Gece çok garip bir rüya gördüm.
+This enchanted ring restores MP while sprinting. : Markette uzun bir sıra vardı.
+The guardian shield restores HP during combat. : Ayakkabımın bağı çözüldü.
+The crystal flask restores spell power instantly. : Bir şarkı aklıma takıldı.
+This combat module regenerates MP instantly. : Sessiz bir sabah oldu.
+The shadow amulet enhances AOE damage instantly. : Çay fazla demliydi.
+This relic boosts DPS output instantly. : Yolda eski bir arkadaşla karşılaştım.
+The arcane tome enhances armor rating during combat. : Saatin alarmı çalmadı.
+The plasma charm reveals critical rate instantly. : Deftere anlamsız çizimler yaptım.
+This enchanted ring enhances HP for 10 seconds. : Kütüphane beklediğimden kalabalıktı.
+The guardian shield activates armor rating instantly. : Bilgisayar garip sesler çıkardı.
+This mystic scroll enhances DPS output instantly. : Güneş batarken gökyüzü kızardı.
+The crystal flask increases armor rating for 10 seconds. : Bir cümleyi yarım bıraktım.
+The shadow amulet increases movement speed instantly. : Kapıyı kilitleyip çıktım.

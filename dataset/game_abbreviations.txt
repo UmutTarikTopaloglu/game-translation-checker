@@ -1,0 +1,10 @@
+HP,CP,Can
+MP,MP,Mana
+XP,DP,Deneyim
+NPC,OOK,Oyuncu Olmayan Karakter
+AOE,EA,Etki Alanı
+DPS,SBH,Saniye Başına Hasar
+RPG,RYO,Rol Yapma Oyunu
+FPS,BŞN,Birinci Şahıs Nişancı
+HUD,AE,Arayüz Ekranı
+AFK,KU,Klavyeden Uzak

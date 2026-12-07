@@ -1,0 +1,15 @@
+# Trained models (too large for GitHub, ~1.1 GB each)
+fine_tuned_model_*/
+Len Deneme/
+checkpoints/
+*.safetensors
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Empty / temporary files
+dataset_send.csv

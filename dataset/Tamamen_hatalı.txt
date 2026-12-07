@@ -1,0 +1,27 @@
+This mystic scroll increases critical rate instantly. : Bu mistik TAŞ kritik oranını anında artırır.
+The shadow amulet increases armor rating instantly. : IŞIK muskası zırh değerini anında artırır.
+This relic restores critical rate when MP is full. : Bu kalıntı MP doluyken kritik oranını yeniler.
+The plasma charm enhances HP instantly. : Plazma tılsımı zırhı yavaşça azaltır.
+The guardian shield regenerates movement speed during combat. : Koruyucu kalkan savaşta saldırı gücünü düşürür.
+This enchanted ring regenerates armor rating during combat. : Bu büyülü yüzük mana tüketimini artırır.
+The arcane tome restores MP when equipped. : Kadim kılıç takıldığında CP kaybettirir.
+The crystal flask reveals AOE damage while sprinting. : Kristal şişe yağmur yağacağını haber verir.
+This combat module boosts AOE damage while sprinting. : Bu savaş modülü karakteri görünmez yapar.
+The guardian shield boosts DPS output when MP is full. : Koruyucu kalkan düşman sayısını artırır.
+The shadow amulet boosts stamina when equipped. : Gölge muskası konuşma hızını yükseltir.
+This relic increases spell power while sprinting. : Bu kalıntı düşmanları iyileştirir.
+The arcane tome boosts movement speed instantly. : Kadim tomar yerçekimini tersine çevirir.
+The plasma charm activates armor rating when MP is full. : Plazma muskası kapıları otomatik açar.
+This enchanted ring restores MP while sprinting. : Bu büyülü yüzük harita boyutunu küçültür.
+The guardian shield restores HP during combat. : Koruyucu kalkan müzik sesini artırır.
+The crystal flask restores spell power instantly. : Kristal şişe gece görüşünü kapatır.
+This combat module regenerates MP instantly. : Bu savaş modülü rastgele eşya siler.
+The shadow amulet enhances AOE damage instantly. : Gölge muskası hava durumunu değiştirir.
+This relic boosts DPS output instantly. : Bu kalıntı karakterin adını değiştirir.
+The arcane tome enhances armor rating during combat. : Kadim tomar düşmanları görünmez yapar.
+The plasma charm reveals critical rate instantly. : Plazma muskası zamanı durdurur.
+This enchanted ring enhances HP for 10 seconds. : Bu büyülü yüzük rengi değiştirir.
+The guardian shield activates armor rating instantly. : Koruyucu kalkan dili değiştirir.
+This mystic scroll enhances DPS output instantly. : Bu mistik parşömen oyunu kapatır.
+The crystal flask increases armor rating for 10 seconds. : Kristal şişe sesli mesaj gönderir.
+The shadow amulet increases movement speed instantly. : Gölge muskası haritayı döndürür.

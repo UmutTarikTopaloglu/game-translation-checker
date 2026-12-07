@@ -1,0 +1,27 @@
+This mystic scroll increases critical rate instantly. : Bu GİZEMLİ parşömen kritik oranını hemen artırır.,1.0
+The shadow amulet increases armor rating instantly. : Gölge muskası zırh değerini hızla artırır.,1.0
+This relic restores critical rate when MP is full. : Bu kalıntı MP doluyken kritik oranını biraz yeniler.,1.0
+The plasma charm enhances HP instantly. : Plazma muskası CP'yi HEMEN güçlendirir.,1.0
+The guardian shield regenerates movement speed during combat. : Koruyucu kalkan savaş sırasında KOŞU hızını yeniler
+This enchanted ring regenerates armor rating during combat. : Bu büyülü yüzük savaşta zırh puanını yeniler
+The arcane tome restores MP when equipped. : Kadim tomar takılınca mana yeniler
+The crystal flask reveals AOE damage while sprinting. : Kristal şişe koşarken alan hasarını gösterir
+This combat module boosts AOE damage while sprinting. : Bu savaş modülü koşu sırasında alan hasarını artırır
+The guardian shield boosts DPS output when MP is full. : Koruyucu kalkan MP doluyken SBH artırır
+The shadow amulet boosts stamina when equipped. : Gölge muskası takıldığında dayanıklılığı güçlendirir
+This relic increases spell power while sprinting. : Bu kalıntı koşarken büyü gücünü biraz artırır
+The arcane tome boosts movement speed instantly. : Kadim tomar anında hız kazandırır
+The plasma charm activates armor rating when MP is full. : Plazma muskası MP doluyken zırhı açar
+This enchanted ring restores MP while sprinting. : Bu büyülü yüzük koşarken mana yeniler
+The guardian shield restores HP during combat. : Koruyucu kalkan savaşta can yeniler
+The crystal flask restores spell power instantly. : Kristal şişe anında büyü gücü verir
+This combat module regenerates MP instantly. : Bu savaş modülü anında mana yeniler
+The shadow amulet enhances AOE damage instantly. : Gölge muskası alan hasarını artırır
+This relic boosts DPS output instantly. : Bu kalıntı SBH'yi yükseltir
+The arcane tome enhances armor rating during combat. : Kadim tomar savaşta zırhı güçlendirir
+The plasma charm reveals critical rate instantly. : Plazma muskası kritik oranını gösterir
+This enchanted ring enhances HP for 10 seconds. : Bu büyülü yüzük CP'yi 10 saniye artırır
+The guardian shield activates armor rating instantly. : Koruyucu kalkan zırhı hemen açar
+This mystic scroll enhances DPS output instantly. : Bu mistik parşömen SBH artırır
+The crystal flask increases armor rating for 10 seconds. : Kristal şişe zırhı 10 saniye artırır
+The shadow amulet increases movement speed instantly. : Gölge muskası hızı anında artırır

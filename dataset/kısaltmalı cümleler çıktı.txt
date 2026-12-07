@@ -1,0 +1,60 @@
+This combat module increases movement speed when MP is full.,Bu savaş modülü mana doluyken hareket hızını artırır.,1.0
+The crystal flask reveals AOE damage while sprinting.,Kristal şişe, depar atarken etki alanı hasarını gösterir.,1.0
+This enchanted ring regenerates AOE damage while sprinting.,Bu büyülü yüzük, depar atarken etki alanı hasarını yeniler.,1.0
+The arcane tome unleashes MP for 10 seconds.,Kadim tomar 10 saniyeliğine mana açığa çıkarır.,1.0
+The crystal flask regenerates stamina when HP is below 30%.,Kristal şişe, can %30'un altındayken dayanıklılığı yeniler.,1.0
+The crystal flask activates MP when equipped.,Kristal şişe takıldığında manayı etkinleştirir.,1.0
+The guardian shield enhances critical rate when MP is full.,Koruyucu kalkan, mana doluyken kritik oranını artırır.,1.0
+The shadow amulet reveals DPS output when HP is below 30%.,Gölge muskası, can %30'un altına düştüğünde saniye başına hasar çıktısını gösterir.,1.0
+The arcane tome increases DPS output for 10 seconds.,Kadim tomar, saniye başına hasar çıktısını 10 saniyeliğine artırır.,1.0
+The plasma charm activates HP when MP is full.,Plazma muskası, mana doluyken canı etkinleştirir.,1.0
+This mystic scroll increases DPS output when HP is below 30%.,"Bu mistik parşömen, can düşükken saniye başına hasar çıktısını artırır.,1.0
+This combat module boosts AOE damage while sprinting.,Bu savaş modülü depar atarken etki alanı hasarını güçlendirir.,1.0
+The guardian shield restores AOE damage instantly.,Koruyucu kalkan etki alanı hasarını anında yeniler.,1.0
+The shadow amulet reveals AOE damage over time.,Gölge muskası zamanla etki alanı hasarını gösterir.,1.0
+The guardian shield increases spell power when HP is below 30%.,"Koruyucu kalkan, can düşükken büyü gücünü artırır.",1.0
+The guardian shield activates DPS output over time.,Koruyucu kalkan zamanla saniye başına hasar çıktısını etkinleştirir.,1.0
+The arcane tome restores MP when equipped.,Kadim tomar takıldığında manayı yeniler.,1.0
+The plasma charm boosts stamina when HP is below 30%.,Plazma muskası can düşükken dayanıklılığı artırır.,1.0
+This relic restores critical rate when MP is full.,Bu kalıntı mana doluyken kritik oranını yeniler.,1.0
+This mystic scroll regenerates armor rating when HP is below 30%.,Bu mistik parşömen can düşükken zırh değerini yeniler.,1.0
+The guardian shield boosts DPS output when MP is full.,Koruyucu kalkan mana doluyken saniye başına hasar çıktısını artırır.,1.0
+The plasma charm enhances HP instantly.,Plazma muskası canı anında güçlendirir.,1.0
+This relic reveals HP when MP is full.,Bu kalıntı mana doluyken can gösterir.,1.0
+This enchanted ring enhances MP when equipped.,Bu büyülü yüzük takıldığında manayı artırır.,1.0
+The arcane tome regenerates MP over time.,Kadim tomar zamanla manayı yeniler.,1.0
+The guardian shield activates MP during combat.,Koruyucu kalkan savaş sırasında manayı etkinleştirir.,1.0
+This combat module restores AOE damage while sprinting.,Bu savaş modülü depar sırasında etki alanı hasarını yeniler.,1.0
+This enchanted ring regenerates DPS output instantly.,Bu büyülü yüzük saniye başına hasar çıktısını anında yeniler.,1.0
+The guardian shield restores MP during combat.,Koruyucu kalkan savaş sırasında manayı yeniler.,1.0
+The arcane tome regenerates HP for 10 seconds.,Kadim tomar 10 saniye boyunca canı yeniler.,1.0
+This combat module reveals spell power when MP is full.,Bu savaş modülü mana doluyken büyü gücünü gösterir.,1.0
+The arcane tome restores spell power when HP is below 30%.,Kadim tomar can düşükken büyü gücünü yeniler.,1.0
+This relic boosts MP during combat.,Bu kalıntı savaş sırasında manayı güçlendirir.,1.0
+This mystic scroll enhances DPS output instantly.,Bu mistik parşömen saniye başına hasar çıktısını anında güçlendirir.,1.0
+The shadow amulet regenerates AOE damage when equipped.,Gölge muskası takıldığında etki alanı hasarını yeniler.,1.0
+This enchanted ring activates AOE damage instantly.,Bu büyülü yüzük etki alanı hasarını anında etkinleştirir.,1.0
+This combat module increases armor rating when MP is full.,Bu savaş modülü mana doluyken zırh değerini artırır.,1.0
+The plasma charm reveals MP instantly.,Plazma muskası manayı anında gösterir.,1.0
+This mystic scroll restores DPS output during combat.,Bu mistik parşömen savaşta saniye başına hasar çıktısını yeniler.,1.0
+The shadow amulet enhances AOE damage instantly.,Gölge muskası etki alanı hasarını anında güçlendirir.,1.0
+The arcane tome reveals HP instantly.,Kadim tomar canı anında gösterir.,1.0
+This enchanted ring enhances HP for 10 seconds.,Bu büyülü yüzük canı 10 saniyeliğine artırır.,1.0
+The plasma charm regenerates DPS output over time.,Plazma muskası zamanla saniye başına hasar çıktısını yeniler.,1.0
+This enchanted ring restores MP while sprinting.,Bu büyülü yüzük depar atarken manayı yeniler.,1.0
+This relic regenerates HP instantly.,Bu kalıntı canı anında yeniler.,1.0
+The arcane tome boosts AOE damage during combat.,Kadim tomar savaş sırasında etki alanı hasarını artırır.,1.0
+The shadow amulet boosts HP instantly.,Gölge muskası canı anında artırır.,1.0
+This enchanted ring increases DPS output during combat.,Bu büyülü yüzük savaş sırasında saniye başına hasar çıktısını artırır.,1.0
+The plasma charm activates armor rating when MP is full.,Plazma muskası mana doluyken zırh değerini etkinleştirir.,1.0
+This combat module regenerates MP instantly.,Bu savaş modülü manay anında yeniler.,1.0
+The plasma charm activates DPS output instantly.,Plazma muskası saniye başına hasar çıktısını anında etkinleştirir.,1.0
+This combat module boosts MP instantly.,Bu savaş modülü manayı anında güçlendirir.,1.0
+The shadow amulet activates HP during combat.,Gölge muskası savaşta canı etkinleştirir.,1.0
+This relic boosts DPS output instantly.,Bu kalıntı saniye başına hasar çıktısını anında artırır.,1.0
+The guardian shield restores HP during combat.,Koruyucu kalkan savaşta canı yeniler.,1.0
+This enchanted ring reveals HP instantly.,Bu büyülü yüzük canı anında gösterir.,1.0
+This guardian shield boosts HP instantly.,Bu koruyucu kalkan canı anında güçlendirir.,1.0
+Drink a health potion when your HP is low.,Canın azaldığında can iksiri iç.,1.0
+Collect mana orbs to restore MP.,mana yenilemek için mana küreleri topla.,1.0
+Your MP is insufficient.,manan yetersiz.,1.0

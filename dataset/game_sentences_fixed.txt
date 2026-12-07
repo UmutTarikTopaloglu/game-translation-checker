@@ -1,0 +1,60 @@
+Drink a health potion when your HP is low: Canın azaldığında can iksiri iç.
+Press E to interact with objects: Nesnelerle etkileşim için E tuşuna bas.
+Your stamina regenerates faster while resting: Dayanıklılığın dinlenirken daha hızlı yenilenir.
+Equip a shield to reduce incoming damage: Gelen hasarı azaltmak için kalkan kuşan.
+Use the minimap to locate mission objectives: Görev hedeflerini bulmak için mini haritayı kullan.
+Collect mana orbs to restore MP: MP yenilemek için mana küreleri topla.
+Hold Shift to sprint: Hızlı koşmak için Shift tuşuna basılı tut.
+Craft weapons at the forge: Silahları dövme tezgâhında üret.
+Save your progress at campfires: İlerleyişini kamp ateşlerinde kaydet.
+Upgrade your armor to increase defense: Savunmayı artırmak için zırhını yükselt.
+Use stealth to avoid enemy detection: Düşman tespitinden kaçınmak için gizlilik kullan.
+Your inventory is full: Envanterin dolu.
+Unlock new abilities by leveling up: Seviye atlayarak yeni yetenekler aç.
+Press M to open the world map: Dünya haritasını açmak için M tuşuna bas.
+Activate the lever to open the gate: Kapıyı açmak için kolu çek.
+You need a key to enter this area: Bu alana girmek için bir anahtar gerekli.
+Use fire spells against ice enemies: Buz düşmanlarına karşı ateş büyüleri kullan.
+Reload your weapon with R: Silahını R ile yeniden doldur.
+Gather resources to build structures: Yapılar inşa etmek için kaynak topla.
+You have discovered a new location: Yeni bir konum keşfettin.
+Enemies become stronger at night: Düşmanlar geceleri daha güçlü olur.
+Cook food to gain temporary buffs: Geçici güçlendirmeler için yemek pişir.
+Follow the marker to reach your goal: Hedefine ulaşmak için işaretçiyi takip et.
+Dodge attacks by rolling: Saldırılardan yuvarlanarak kaç.
+Your weapon is about to break: Silahın kırılmak üzere.
+Use healing spells to support allies: Müttefikleri desteklemek için iyileştirme büyüleri kullan.
+Open chests to find valuable loot: Değerli ganimet bulmak için sandıkları aç.
+Set traps to ambush enemies: Düşmanları pusuya düşürmek için tuzak kur.
+Complete quests to earn rewards: Ödül kazanmak için görevleri tamamla.
+Your MP is insufficient: MP'nin yetersiz.
+Press Space to jump: Zıplamak için Space tuşuna bas.
+Revive teammates by holding F: Takım arkadaşlarını F'ye basılı tutarak dirilt.
+Spend skill points to enhance abilities: Yetenekleri geliştirmek için beceri puanları harca.
+Use grenades to deal area damage: Alan hasarı vermek için el bombalarını kullan.
+Fast travel is locked during combat: Hızlı seyahat savaş sırasında kilitlidir.
+Your backpack capacity has increased: Sırt çantası kapasiten arttı.
+Defeat bosses to progress the story: Hikâyede ilerlemek için bossları yen.
+This spell requires more mana: Bu büyü daha fazla mana gerektiriyor.
+Hold right-click to aim: Nişan almak için sağ tıklamayı basılı tut.
+Repair gear at the workshop: Ekipmanı tamirhânede onar.
+Perform combos by timing your attacks: Saldırılarını zamanlayarak kombolar yap.
+Buy items from merchants: Eşya satın almak için tüccarları ziyaret et.
+The path is blocked: Yol kapalı.
+You gained a new companion: Yeni bir yoldaş kazandın.
+Switch weapons with the mouse wheel: Silahları fare tekerleği ile değiştir.
+Your stamina is depleted: Dayanıklılığın tükendi.
+Avoid traps placed by enemies: Düşmanların kurduğu tuzaklardan kaç.
+Activate checkpoints to respawn there: Orada yeniden doğmak için kontrol noktalarını etkinleştir.
+Your attack power has increased: Saldırı gücün arttı.
+Use antidotes to cure poison: Zehri iyileştirmek için panzehir kullan.
+Hold to charge your attack: Saldırını doldurmak için basılı tut.
+Your companion needs healing: Yoldaşının iyileştirmeye ihtiyacı var.
+Switch to ranged attacks from a distance: Uzaktan menzilli saldırılara geç.
+Use the environment to gain an advantage: Avantaj sağlamak için çevreyi kullan.
+Your quest log has been updated: Görev günlüğün güncellendi.
+Climb walls to reach higher areas: Daha yüksek alanlara ulaşmak için duvarlara tırman.
+You earned experience points: Deneyim puanı kazandın.
+Avoid enemy fire by taking cover: Siper alarak düşman ateşinden kaç.
+Defend the objective until the timer ends: Sayaç bitene kadar hedefi savun.
+Press Tab to view your stats: İstatistiklerini görmek için Tab tuşuna bas.
