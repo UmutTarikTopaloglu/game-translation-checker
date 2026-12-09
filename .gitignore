@@ -13,3 +13,7 @@ venv/
 
 # Empty / temporary files
 dataset_send.csv
+
+# Intermediate converter outputs (not used for training)
+/dataset.csv
+/sentences.csv
